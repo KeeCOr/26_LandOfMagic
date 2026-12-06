@@ -2,6 +2,7 @@
 extends Control
 
 const Art = preload("res://scripts/ArtLibrary.gd")
+const Ui = preload("res://scripts/UiStyle.gd")
 
 @onready var stage_grid: GridContainer = $VBoxContainer/StageGrid
 @onready var back_button: Button = $VBoxContainer/BackButton
@@ -9,8 +10,11 @@ const Art = preload("res://scripts/ArtLibrary.gd")
 
 func _ready() -> void:
 	_setup_art()
+	Ui.button(back_button, "navigation")
+	stage_grid.columns = 1
 	back_button.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/main_menu/MainMenu.tscn"))
 	_build_stage_buttons()
+	stage_grid.get_child(0).grab_focus()
 
 func _setup_art() -> void:
 	var bg := TextureRect.new()
@@ -34,13 +38,16 @@ func _build_stage_buttons() -> void:
 		child.queue_free()
 	for i in range(1, 6):
 		var btn = Button.new()
-		btn.text = "Stage %d" % i
+		btn.text = "1 · 초원 공성전 — 3 웨이브 + 보스" if i == 1 else "%d · 준비 중" % i
 		btn.custom_minimum_size = Vector2(84, 54)
-		btn.disabled = not (i in SaveData.unlocked_stages)
+		btn.disabled = i != 1 or not (i in SaveData.unlocked_stages)
+		Ui.button(btn, "primary" if i == 1 else "secondary")
 		btn.pressed.connect(_on_stage_selected.bind(i))
 		stage_grid.add_child(btn)
 
 func _on_stage_selected(stage_number: int) -> void:
+	if stage_number != 1 or not (stage_number in SaveData.unlocked_stages):
+		return
 	GameState.current_stage = stage_number
 	GameState.reset_run()
 	get_tree().change_scene_to_file("res://scenes/placement/PlacementScreen.tscn")

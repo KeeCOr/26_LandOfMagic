@@ -2,6 +2,12 @@
 extends GutTest
 
 var _level_up_count := 0
+var old_meta: Dictionary
+func before_all() -> void:
+	old_meta = SaveData.meta_upgrades.duplicate(true)
+	SaveData.meta_upgrades = {}
+func after_all() -> void:
+	SaveData.meta_upgrades = old_meta
 
 func before_each() -> void:
 	_level_up_count = 0

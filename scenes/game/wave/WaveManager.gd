@@ -9,6 +9,8 @@ var active_enemies: Array = []
 var spawn_timer: float = 0.0
 var wave_timer: float = 0.0
 var is_wave_active: bool = false
+var boss_enemy: Enemy = null
+var boss_defeated: bool = false
 var castle: Castle = null
 var enemy_container: Node = null
 
@@ -29,40 +31,55 @@ func start_next_wave() -> void:
 	wave_timer = wave.duration
 	spawn_timer = 0.0
 	is_wave_active = true
+	boss_enemy = null
+	boss_defeated = false
 	emit_signal("wave_started", current_wave_index + 1)
+	if wave.is_boss_wave and not wave.enemy_pool.is_empty():
+		boss_enemy = _spawn_data(wave.enemy_pool[0])
 
 func _process(delta: float) -> void:
 	if not is_wave_active:
 		return
 	var wave = wave_data_list[current_wave_index]
-
-	spawn_timer -= delta
-	if spawn_timer <= 0.0 and active_enemies.size() < wave.max_enemies_at_once:
-		spawn_timer = wave.spawn_interval
-		_spawn_enemy(wave)
-
-	wave_timer -= delta
-	active_enemies = active_enemies.filter(func(e): return is_instance_valid(e))
-
-	if wave_timer <= 0.0 and active_enemies.is_empty():
+	wave_timer = maxf(0.0, wave_timer - delta)
+	active_enemies = active_enemies.filter(func(e): return is_instance_valid(e) and not e.dead)
+	if wave_timer > 0.0 and not boss_defeated:
+		spawn_timer -= delta
+		if spawn_timer <= 0.0 and active_enemies.size() < wave.max_enemies_at_once:
+			spawn_timer = wave.spawn_interval
+			_spawn_enemy(wave)
+	if (wave_timer <= 0.0 or boss_defeated) and active_enemies.is_empty():
 		is_wave_active = false
-		emit_signal("wave_cleared", current_wave_index + 1)
+		if current_wave_index == wave_data_list.size() - 1:
+			all_waves_cleared.emit()
+		else:
+			wave_cleared.emit(current_wave_index + 1)
 
 func _spawn_enemy(wave: WaveData) -> void:
-	if wave.enemy_pool.is_empty() or not is_instance_valid(castle):
+	if wave.enemy_pool.is_empty():
 		return
-	var data = _pick_enemy(wave)
+	# The first entry is the boss; it is spawned once at wave start.
+	if wave.is_boss_wave:
+		if wave.enemy_pool.size() > 1:
+			_spawn_data(wave.enemy_pool[randi_range(1, wave.enemy_pool.size() - 1)])
+	else:
+		_spawn_data(_pick_enemy(wave))
+
+func _spawn_data(data: EnemyData) -> Enemy:
+	if not is_instance_valid(castle) or not is_instance_valid(enemy_container):
+		return null
 	var scene = load(data.scene_path) as PackedScene
 	if not scene:
 		push_error("WaveManager: scene not found at " + data.scene_path)
-		return
+		return null
 	var enemy = scene.instantiate() as Enemy
 	enemy.enemy_data = data
 	enemy.init(castle)
 	enemy.died.connect(_on_enemy_died)
-	enemy.global_position = castle.global_position + _random_edge_offset()
 	enemy_container.add_child(enemy)
+	enemy.global_position = castle.global_position + _random_edge_offset()
 	active_enemies.append(enemy)
+	return enemy
 
 func _random_edge_offset() -> Vector2:
 	var dist = 500.0 + randf() * 100.0
@@ -84,5 +101,9 @@ func _pick_enemy(wave: WaveData) -> EnemyData:
 	return wave.enemy_pool[0]
 
 func _on_enemy_died(enemy: Enemy, xp_amount: int) -> void:
+	if enemy not in active_enemies:
+		return
 	active_enemies.erase(enemy)
+	if enemy == boss_enemy:
+		boss_defeated = true
 	GameState.gain_xp(float(xp_amount))

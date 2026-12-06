@@ -1,0 +1,445 @@
+{
+  "pack": 32,
+  "title": "Cute Dungeon Megapack",
+  "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+  "license": "CC0; embedded original License.txt",
+  "files": [
+    {
+      "file": "Floor_1_1A.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Floor_1_1A.glb",
+      "sha256": "1bb88f46488463cf2966925737553bf47e70fe903db3adbc429dbcc3f832df19"
+    },
+    {
+      "file": "Wall_1_1A.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Walls/Wall_1_1A.glb",
+      "sha256": "e7be66ed71e1564c269334eebe917264c8c0a4d0c7784f9670aebc79ff9ee12f"
+    },
+    {
+      "file": "Wall_2_1A.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Walls/Wall_2_1A.glb",
+      "sha256": "bccc69f05fa7441f788c3d95e2462128691ee9c13b9650c37451649a0b1a6de5"
+    },
+    {
+      "file": "Table_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Table_1.glb",
+      "sha256": "be5614aa91943edcb1e3437f51c390df5ee1b7c889bdb042e93a2c46b42b830e"
+    },
+    {
+      "file": "Table_2_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Table_2_1.glb",
+      "sha256": "9e3ebc94505613a663a35272e1bda21d504c0e396d6eb10c439e6a814e234649"
+    },
+    {
+      "file": "Chair_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Chair_1.glb",
+      "sha256": "576db609c1aecfc28e5eafc536b766d2e3efa1ea5d55e639a0fcd9b7125c4216"
+    },
+    {
+      "file": "Shelf_Long_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Shelf_Long_1.glb",
+      "sha256": "32823a2a3c285a8d24f8690ec361e39442a25071bc5edfe622e86f5d02db01d8"
+    },
+    {
+      "file": "hanging_shelf_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/hanging_shelf_1.glb",
+      "sha256": "7343413286004b823fe964bce1981935f25af0658ffd9a05a1360a466d7969c6"
+    },
+    {
+      "file": "Book_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_1_1.glb",
+      "sha256": "a389b1385290a48827fc1b1f6a805fe4e4aadb4f0f4823a00942846a01e64a19"
+    },
+    {
+      "file": "Book_2_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_2_1.glb",
+      "sha256": "2c43966f76c3e552e60647118878f690288938339324be0d92954331306a031a"
+    },
+    {
+      "file": "Book_3_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_3_1.glb",
+      "sha256": "d5ff52f5d4793967c5bdfc34748f530ad72b8649794c735ab76c505ac41945c4"
+    },
+    {
+      "file": "Chest_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Chest_1.glb",
+      "sha256": "839b382c0a103e8c4e8ba02bf58f92168e15f7756bfbc6be315bcb93f693e677"
+    },
+    {
+      "file": "Barrel_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Barrel_1_1.glb",
+      "sha256": "6ff3fd331b741ceb1a9ed08a012fbfb66f675ce12b25cc6548a7248841370cc8"
+    },
+    {
+      "file": "Barrel_2.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Barrel_2.glb",
+      "sha256": "91879b7666d6008367fdf1be7d7bba47741237646397077616b6917f89e1dd73"
+    },
+    {
+      "file": "Torch.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Torch.glb",
+      "sha256": "2ac801001a6b84bfd1e14561f42696bbcb0eb495fd1906e52ea6f865122c0eb0"
+    },
+    {
+      "file": "Wardrobe_2.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Wardrobe_2.glb",
+      "sha256": "d5643c9da55fb133697a28c53213f4f6f1094649ad7e578c940283ea01721eab",
+      "pack": 32
+    },
+    {
+      "file": "CandleHolder_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/CandleHolder_1_1.glb",
+      "sha256": "62967281c0ff35d4bca2dbff6165a8717e5ea64dd233c254987b75498196cf3e",
+      "pack": 32
+    },
+    {
+      "file": "Candle_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Candle_1.glb",
+      "sha256": "daa74b993fc40ca98c9b3498a64c84730d9c927938167b898d2850844de1eedc",
+      "pack": 32
+    },
+    {
+      "file": "Plate_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Plate_1_1.glb",
+      "sha256": "1ed47bda71793982a06f9c414cc3de1f5ae0d43a508a10c2d9a5b1532c8c254d",
+      "pack": 32
+    },
+    {
+      "file": "Cup_2_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Cup_2_1.glb",
+      "sha256": "b465ca6fb18791d3f85162c51fba3940f80983723074518a1401d13e4f6061b1",
+      "pack": 32
+    },
+    {
+      "file": "Key_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Key_1_1.glb",
+      "sha256": "98aaedb38b35f1349d30b2daab6046f7bfe4412c2f2f650c11ee84c6c979c9de",
+      "pack": 32
+    },
+    {
+      "file": "Book_6.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_6.glb",
+      "sha256": "6f8b7b50cf7859b514580b9ff1033d71d5ad782834e4814d2c3b905421444ac8",
+      "pack": 32
+    },
+    {
+      "file": "Book_1_2.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_1_2.glb",
+      "sha256": "c487c870cfa7e97bb62f3c619b1e1e02a40273225cd4058099c08b60f3cce779",
+      "pack": 32
+    },
+    {
+      "file": "Book_1_3.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Book_1_3.glb",
+      "sha256": "32d3676a6d16a41cde0dd07f40afdd637972c6dc724716223501328626cb98ad",
+      "pack": 32
+    },
+    {
+      "file": "Potion_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Potion_1_1.glb",
+      "sha256": "5184a057f739ed8a1d2b17669673432b38854b633c6e188ce741d738ca910d13",
+      "pack": 32
+    },
+    {
+      "file": "Potion_2_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Potion_2_1.glb",
+      "sha256": "f129740e34de196711076d792c8d8ee6f68a9c0d8fafd1074a3316f6d999ebd1",
+      "pack": 32
+    },
+    {
+      "file": "Chain_1_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Chain_1_1.glb",
+      "sha256": "22d153d0ae5714ae251db1ebb937d3ceba6af2af4f844d717ed13aaac4362dc6",
+      "pack": 32
+    },
+    {
+      "file": "Cage_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Cage_1.glb",
+      "sha256": "1cb70076977ea918ff4ffdf537ea8849e6c9096b270d011734177f4c6bdd32e3",
+      "pack": 32
+    },
+    {
+      "file": "SkullCandle.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/SkullCandle.glb",
+      "sha256": "41728998a7ef0cfa3392cb6b618aca98482da9a7df13195a936fd4c152c912c4",
+      "pack": 32
+    },
+    {
+      "file": "Stool_1.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Furniture/Stool_1.glb",
+      "sha256": "80779adf56d8025271d50d89d0b55ab2da62342f0a62871459abb754c791195c",
+      "pack": 32
+    },
+    {
+      "file": "Arch_2A.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Walls/Arch_2A.glb",
+      "sha256": "5d3856a05df322bd584548e124f8ccd9fda348179f860520f3c6c896f60e725c",
+      "pack": 32
+    },
+    {
+      "file": "Pilar_1_1A.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Walls/Pilar_1_1A.glb",
+      "sha256": "281d948049c67bb50495c717958927ca404c2d39d04c89586799eb4a8c41cd43",
+      "pack": 32
+    },
+    {
+      "file": "Sztandar1_3.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Other/Sztandar1_3.glb",
+      "sha256": "0ed6d159de313d84000f25957dc1a5694077111d39c71367aed650cd8b3b04ee",
+      "pack": 32
+    },
+    {
+      "file": "Wall_Door.glb",
+      "archive_member": "DUNGEON EXPORT/gLTF/Walls/Wall_Door.glb",
+      "sha256": "03bfead961781632750973c97055c4f3e49ef3f50c975e62120d20e66b480d4d",
+      "pack": 32
+    }
+  ],
+  "additional_packs": [
+    {
+      "pack": 58,
+      "title": "ModulaCraft Haunted Swamp Builder",
+      "license": "EmacEArt Asset License: personal/commercial project use; no standalone asset redistribution",
+      "license_file": "LICENSE_SWAMPARCH.txt",
+      "files": [
+        {
+          "file": "EA_Prop_Cont_Box_01a.glb",
+          "archive": "D:/CodexWork/40_OS/assets/creator-bundle/all/058/swamp-builder-godot.zip",
+          "archive_member": "SwampArch/Meshes/EA_Prop_Cont_Box_01a.glb",
+          "sha256": "8e8028961baaeef7053d717f09c4347987081fddc2b6d060a8d340f7d91a4f86",
+          "pack": 58
+        },
+        {
+          "file": "EA_Prop_Cont_Box_02a.glb",
+          "archive": "D:/CodexWork/40_OS/assets/creator-bundle/all/058/swamp-builder-godot.zip",
+          "archive_member": "SwampArch/Meshes/EA_Prop_Cont_Box_02a.glb",
+          "sha256": "c6b2ec900f846297d35def111fb8d4ef0c9dab93fe25a8173750767cb61c8e85",
+          "pack": 58
+        },
+        {
+          "file": "EA_Prop_Fur_Shelf_01a.glb",
+          "archive": "D:/CodexWork/40_OS/assets/creator-bundle/all/058/swamp-builder-godot.zip",
+          "archive_member": "SwampArch/Meshes/EA_Prop_Fur_Shelf_01a.glb",
+          "sha256": "036eda06788d6455e6cee48304cbf9c236a53cf218da70c81bb5dc2193086098",
+          "pack": 58
+        },
+        {
+          "file": "EA_lampStreet_end_01a.glb",
+          "archive": "D:/CodexWork/40_OS/assets/creator-bundle/all/058/swamp-builder-godot.zip",
+          "archive_member": "SwampArch/Meshes/EA_lampStreet_end_01a.glb",
+          "sha256": "55d0db10489d544a6b413293be5756ca964a6c129135fb8c64063da7d9fe189b",
+          "pack": 58
+        }
+      ],
+      "textures": [
+        {
+          "file": "SwampArch.png",
+          "archive_member": "SwampArch/Textures/SwampArch.png",
+          "sha256": "33e02405b5cf55a7f3db441d2fba5553e688ddf73135d907e3a5dc711aba4e66"
+        }
+      ]
+    }
+  ],
+  "repository": "https://drive.google.com/drive/folders/17bQeb5QMxydOMpm_-UMJfF3X9IP27E1x",
+  "original_license": "LICENSE.txt",
+  "render": {
+    "engine": "Godot 4.3 stable",
+    "script": "D:\\CodexWork\\26_LM\\creator-bundle-20261106\\render\\render_rooms.gd",
+    "script_sha256": "958ba0c2f715f9071d2f2bf1b1e89477abde1d36d9defb3fb20432943fd14533",
+    "method": "Native 3D SubViewport; only rendered PNGs ship, purchased models remain local",
+    "material_adjustments": "Pack58 original SwampArch palette and 0.858491 base tint restored; lamps bronze, original silver key retinted brass; source GLBs unmodified"
+  },
+  "room_model_usage": {
+    "cellar": [
+      "Floor_1_1A",
+      "Wall_1_1A",
+      "Wall_2_1A",
+      "Torch",
+      "Barrel_1_1",
+      "Barrel_2",
+      "Chest_1",
+      "Book_3_1",
+      "EA_Prop_Cont_Box_01a",
+      "EA_Prop_Cont_Box_02a",
+      "EA_Prop_Fur_Shelf_01a",
+      "Potion_2_1",
+      "Cage_1",
+      "Chain_1_1",
+      "SkullCandle"
+    ],
+    "clue_key": [
+      "Key_1_1"
+    ],
+    "clue_letter": [
+      "Book_6"
+    ],
+    "clue_record": [
+      "Book_3_1"
+    ],
+    "foyer": [
+      "Floor_1_1A",
+      "Wall_1_1A",
+      "Wall_2_1A",
+      "Torch",
+      "Arch_2A",
+      "Wall_Door",
+      "Pilar_1_1A",
+      "EA_lampStreet_end_01a",
+      "Table_1",
+      "CandleHolder_1_1",
+      "Candle_1",
+      "Sztandar1_3",
+      "Chest_1"
+    ],
+    "parlor": [
+      "Floor_1_1A",
+      "Wall_1_1A",
+      "Wall_2_1A",
+      "Torch",
+      "Table_1",
+      "Chair_1",
+      "Book_1_1",
+      "Chest_1",
+      "Wardrobe_2",
+      "CandleHolder_1_1",
+      "Candle_1",
+      "Plate_1_1",
+      "Cup_2_1",
+      "Sztandar1_3",
+      "Stool_1"
+    ],
+    "study": [
+      "Floor_1_1A",
+      "Wall_1_1A",
+      "Wall_2_1A",
+      "Torch",
+      "Shelf_Long_1",
+      "Book_1_1",
+      "Book_1_2",
+      "Book_1_3",
+      "Table_2_1",
+      "Chair_1",
+      "Book_2_1",
+      "Key_1_1",
+      "CandleHolder_1_1",
+      "Candle_1",
+      "Potion_1_1",
+      "hanging_shelf_1"
+    ]
+  },
+  "used_model_count": 38,
+  "added_model_variants": [
+    "Arch_2A",
+    "Book_1_2",
+    "Book_1_3",
+    "Book_6",
+    "Cage_1",
+    "CandleHolder_1_1",
+    "Candle_1",
+    "Chain_1_1",
+    "Cup_2_1",
+    "EA_Prop_Cont_Box_01a",
+    "EA_Prop_Cont_Box_02a",
+    "EA_Prop_Fur_Shelf_01a",
+    "EA_lampStreet_end_01a",
+    "Key_1_1",
+    "Pilar_1_1A",
+    "Plate_1_1",
+    "Potion_1_1",
+    "Potion_2_1",
+    "SkullCandle",
+    "Stool_1",
+    "Sztandar1_3",
+    "Wall_Door",
+    "Wardrobe_2"
+  ],
+  "runtime": {
+    "rooms": "scenes/exploration/MansionExploration.gd ROOM_ART",
+    "clues": "CLUE_ART result header, illustration only",
+    "menu": "scenes/main_menu/MainMenu.gd MenuBackdrop",
+    "upgrades": "scenes/ui/MetaScreen.gd MansionBackdrop"
+  },
+  "review": {
+    "scope": "85 pack titles searched; 12 relevant pack archives/formats/licenses inspected; selected assets rendered and visually inspected, not a visual review of all models in every pack",
+    "adopted": [
+      32,
+      58
+    ],
+    "deferred": {
+      "3": "large medieval village; no additional current screen need",
+      "8": "town exterior; current interior style preserved",
+      "12": "Victorian town Unity/FBX/Blend; no need for extra conversion",
+      "14": "cemetery scope, current three rooms preserved",
+      "19": "overlap with32; root license has CC0 plus extra restrictions, not reused",
+      "62": "cemetery theme, not current room content",
+      "64": "tomb/crypt architecture would change current visual identity",
+      "67": "pumpkin seasonal identity not requested",
+      "81": "7z format, equivalent props already available in32",
+      "82": "retro interior off-theme"
+    }
+  },
+  "derived_assets": [
+    {
+      "path": "assets/art/creator_bundle/backgrounds/foyer.png",
+      "bytes": 320463,
+      "sha256": "0a3ebfd7552f5d777484bc1e50bbcd82c46b1d318e2f35ba2b24d15599b267b9",
+      "dimensions": [
+        1600,
+        720
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/clues/clue_key.png",
+      "bytes": 16668,
+      "sha256": "17a910617dffdf775c970b71de5149af76a9d1ceea4bcb868115824ff72fe52f",
+      "dimensions": [
+        384,
+        384
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/clues/clue_letter.png",
+      "bytes": 19620,
+      "sha256": "6b4e638851c8a818bdad714adfb61d6161760b32c3df824bd363c4a0238b2d17",
+      "dimensions": [
+        384,
+        384
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/clues/clue_record.png",
+      "bytes": 25785,
+      "sha256": "2ae807e4fdcb34bd422045108c92edc05bb32948936dc620a5a5aa444f12e8d8",
+      "dimensions": [
+        384,
+        384
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/rooms/cellar.png",
+      "bytes": 346922,
+      "sha256": "ef8599ffadfb0370ebd754b06614f981c16020503287c4b58a4cac5410d76dd2",
+      "dimensions": [
+        1600,
+        720
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/rooms/parlor.png",
+      "bytes": 299255,
+      "sha256": "ee895e0a54174784c771520dd4b6e0d4efb5dea25da71d3d481a05d07a3e12e4",
+      "dimensions": [
+        1600,
+        720
+      ]
+    },
+    {
+      "path": "assets/art/creator_bundle/rooms/study.png",
+      "bytes": 324991,
+      "sha256": "8c0a40b4ee1d4a7d1f52e0e79e69e49c7abf6f203e4adaa8ecf4c05cbdf7a25a",
+      "dimensions": [
+        1600,
+        720
+      ]
+    }
+  ]
+}

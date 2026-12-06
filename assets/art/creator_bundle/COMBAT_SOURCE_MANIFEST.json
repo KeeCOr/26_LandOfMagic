@@ -1,0 +1,172 @@
+{
+  "created_at": "2026-11-07",
+  "purpose": "Original May14 GDD restoration: moving castle defense and bright fantasy battle environment",
+  "source_spec": "docs/superpowers/specs/2026-05-14-LM-design.md",
+  "derivation": "Godot4.3 orthographic native rendering. Uniform per-model scaling; castle composite. Spike fence uses purchased fence with recolored pointed crystal geometry as steel spikes. Original hero, crossbow, catapult and healing-fountain sprites intentionally retained because purchased models inspected did not match their gameplay roles.",
+  "provenance": [
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Buildings/Castle_Gate.glb",
+      "local_model": "Castle_Gate.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Buildings/Castle_Tower.glb",
+      "local_model": "Castle_Tower.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Buildings/Castle_Wall.glb",
+      "local_model": "Castle_Wall.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Nature/Tree_1_1_A.glb",
+      "local_model": "Tree_1_1_A.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Nature/Rock_1_1_A.glb",
+      "local_model": "Rock_1_1_A.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Nature/Bush_1_1_A.glb",
+      "local_model": "Bush_1_1_A.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Crystal_1.glb",
+      "local_model": "Crystal_1.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Walls/Fence_1_1A.glb",
+      "local_model": "Fence_1_1A.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Furniture/Floor_1_1A.glb",
+      "local_model": "Floor_1_1A.glb"
+    }
+  ],
+  "license_notes": {
+    "019": "Original License_019.txt says CC0 plus additional standalone-redistribution restrictions; retain full terms. Derived game art only, no source meshes packaged.",
+    "032": "CC0; original full License_032.txt retained."
+  },
+  "outputs": [
+    {
+      "file": "res://assets/art/creator_bundle/combat/castle.png",
+      "dimensions": [
+        192,
+        160
+      ],
+      "sha256": "df9a22520c9f2454d753c21ba2418be726796dfdcd352a9d0c1d61bd6fb90a8e",
+      "transparent": true,
+      "models": [
+        "Castle_Gate",
+        "Castle_Tower",
+        "Castle_Wall"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/mana_orb.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "d6e5c01b6abb342e2ff2e3bb2afe0802cb856620098d3522d4a34ec4d77d68af",
+      "transparent": true,
+      "models": [
+        "Floor_1_1A",
+        "Crystal_1"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/spike_fence.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "08a9d0f5019562adf13062b2a71e463ad7c9ab3d3e817da3f3c2fdeb4b945ffb",
+      "transparent": true,
+      "models": [
+        "Fence_1_1A",
+        "Crystal_1"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/tree.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "73f377739c75f3dcfacf60ff73e13bc070cd801c114806044f6a901f595acccc",
+      "transparent": true,
+      "models": [
+        "Tree_1_1_A"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/rock.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "a5d0d72f1e2b5a5aa2ba206553c3a12fb6fc7ffd6d9d07646c44a4619ef0beb2",
+      "transparent": true,
+      "models": [
+        "Rock_1_1_A"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/battlefield.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "cfe90ff5df11e74a11b321befc998e203dc87693b6130e8f38bef866563fcaaa",
+      "transparent": false,
+      "models": [
+        "Bush_1_1_A",
+        "Rock_1_1_A"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/combat/backdrop.png",
+      "dimensions": [
+        1600,
+        720
+      ],
+      "sha256": "c671ee5489ca08366eca35faf2edf840758ebd1fa08054e31d01e0860bba9e9f",
+      "transparent": false,
+      "models": [
+        "Castle_Gate",
+        "Castle_Tower",
+        "Castle_Wall",
+        "Tree_1_1_A",
+        "Rock_1_1_A"
+      ]
+    }
+  ],
+  "render_source_local": "D:\\CodexWork\\26_LM\\combat-restore-20261107\\render\\render.gd",
+  "verification": "All seven PNG outputs visually inspected; transparent sprite alpha corner checked. Battlefield sparse props stay clear of tile edges."
+}

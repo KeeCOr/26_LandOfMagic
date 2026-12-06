@@ -9,4 +9,5 @@ func _attack(target: Enemy) -> void:
 	proj.global_position = global_position
 	var dir = (target.global_position - global_position).normalized()
 	proj.init(get_damage(), 150.0, dir, target)
+	proj.blast_radius = 80.0
 	get_tree().current_scene.add_child(proj)

@@ -1,0 +1,25 @@
+{
+  "generated_at_kst": "2026-11-21",
+  "generator": "OpenAI built-in image generation",
+  "source_type": "original project-bound raster generation; no third-party image input",
+  "runtime_scope": "Stage 1 enemy sprites and local combat presentation only; collision, combat, rewards, saves, and timing are unchanged.",
+  "asset_pipeline": "Generated transparent RGBA sources were alpha-cropped with a 3.5% safety margin, then resized with Lanczos onto the pre-existing runtime canvas dimensions.",
+  "attribution": "not required for this original generated output",
+  "assets": [
+    {"path": "assets/art/enemies/goblin.png", "role": "goblin melee raider", "dimensions": [88, 88], "sha256": "5059d90820380fe63b2ec609ef3e03e7e38eab6037d87e24c71d8aa828281835", "prompt_summary": "low-poly goblin raider with dagger and buckler; transparent top-down game sprite"},
+    {"path": "assets/art/enemies/goblin_archer.png", "role": "goblin ranged archer", "dimensions": [88, 88], "sha256": "7b0b8b69a136e2e38ed067fb599be073847905d58cc99bbf47bbe906762ff9c4", "prompt_summary": "low-poly goblin archer with bow and quiver; transparent top-down game sprite"},
+    {"path": "assets/art/enemies/orc.png", "role": "orc bruiser", "dimensions": [104, 104], "sha256": "09efb23f0a92bf0616fa1a4ebcd7dca6cb5abc14e7b60c84c0a8259e70875b16", "prompt_summary": "heavy low-poly orc with mace and shoulder armor; transparent top-down game sprite"},
+    {"path": "assets/art/enemies/troll.png", "role": "troll brute", "dimensions": [128, 128], "sha256": "cac8be4a054b5f8bf4ffecd299f9983d128d666f8e89b630ec131dca80e703e1", "prompt_summary": "large low-poly troll with stone club and mossy hide; transparent top-down game sprite"},
+    {"path": "assets/art/enemies/boss_stage1.png", "role": "stage 1 goblin warlord boss", "dimensions": [160, 160], "sha256": "7003468d9a9f8b650cbe76215da998985ae1deddf0d6d4b5b3eb268a0081e928", "prompt_summary": "low-poly horned goblin warlord with banner-totem and cleaver; transparent top-down game sprite"},
+    {"path": "assets/art/effects/projectile_bolt.png", "role": "shared ranged projectile", "dimensions": [64, 24], "sha256": "c148b448bf1340009b88218b305be156a4cfc9e76e69eab01bd411226b06383b", "prompt_summary": "steel bolt with amber fletching and tight blue trail; transparent game sprite"},
+    {"path": "assets/art/effects/hit_burst.png", "role": "hit, death, and castle-hit local VFX", "dimensions": [128, 128], "sha256": "ef6f5f94d3796ed6a7baff8d45556962c111cbea85522ca9a464944436e3c93e", "prompt_summary": "faceted golden impact burst; transparent game VFX"},
+    {"path": "assets/art/effects/slash_arc.png", "role": "slash and projectile-launch local VFX", "dimensions": [128, 128], "sha256": "5e7b70ab44624c47bb9b498857d21b28332bdb9c1a8f1c171abd592da4152748", "prompt_summary": "faceted amber sword-swipe crescent; transparent game VFX"},
+    {"path": "assets/art/effects/restoration_sigil.png", "role": "heal and deployment local VFX", "dimensions": [128, 128], "sha256": "f0a7a6963246d6a9d1c4544d5576d3c48308a0400db460690df8d68a803f93a2", "prompt_summary": "emerald restoration sigil with crystals and leaves; transparent game VFX"}
+  ],
+  "first_runtime_references": [
+    "scripts/ArtLibrary.gd",
+    "scenes/game/enemies/Enemy.gd",
+    "scenes/game/projectiles/Projectile.gd",
+    "scripts/CombatEffect.gd"
+  ]
+}

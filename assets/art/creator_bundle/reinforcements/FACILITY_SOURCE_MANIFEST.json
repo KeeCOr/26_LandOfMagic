@@ -1,0 +1,143 @@
+{
+  "created_at": "2026-11-07",
+  "purpose": "Original moving-castle defense asset expansion requested by user",
+  "source_spec": "docs/superpowers/specs/2026-05-14-LM-design.md",
+  "derivation": "Original derived facility composites, not pre-made siege models: purchased bow/floor on simple structural mount for crossbow; purchased cart/wheels/plank/bowl/rock with original supports for catapult; purchased bowl/floor/crystal with original water geometry for healing fountain. Source geometry uniformly scaled; native orthographic render.",
+  "renderer": "Godot4.3 native OpenGL; projection bounds framed with18%margin; source models preserved",
+  "render_source_local": "D:\\CodexWork\\26_LM\\asset-expansion-20261107\\environment-render\\render.gd",
+  "provenance": [
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_Env_Rock_01a_PRE.glb",
+      "model_sha256": "753c5fe8694d64c802b5dad152b6a520f1b740429d4aa3de8a9568b02cd69111",
+      "local_file": "EA_Env_Rock_01a_PRE.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Weapons/Bow_1_1_A.glb",
+      "model_sha256": "34221f77a65529ee484d237d2ba64a074f4ec59d9f5eaaa977d23c65a16a8ec8",
+      "local_file": "Bow_1_1_A.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Other/Cart_1_A.glb",
+      "model_sha256": "538890be5c4a3ecde88b78a8b16384a68c447f34187bedaa17b12cdabcbe26c0",
+      "local_file": "Cart_1_A.glb"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Tools/Wheel_A.glb",
+      "model_sha256": "da7af43d9599adfe5a911d8745faab83885cb3e6f64ab0713bdc5766c62f6a27",
+      "local_file": "Wheel_A.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Plank_1_1.glb",
+      "model_sha256": "eea163ac2d18426c8a1e92706504fec6e8d288b146f29723297da078f069e09b",
+      "local_file": "Plank_1_1.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Bowl_2_2.glb",
+      "model_sha256": "bd23a6dcf367d829a2931d7946730bcf98f5c7f831e794c312444db32da526bc",
+      "local_file": "Bowl_2_2.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Crystal_2.glb",
+      "model_sha256": "301bdd4116475a9709fd3126c8b44fbe5e89364006a56498208f27e27b837da5",
+      "local_file": "Crystal_2.glb"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Furniture/Floor_1_1A.glb",
+      "model_sha256": "1bb88f46488463cf2966925737553bf47e70fe903db3adbc429dbcc3f832df19",
+      "local_file": "Floor_1_1A.glb"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/facilities/crossbow.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "d4cd09089da0a68790e1bb1b8094523cb160d43a745886905d3ef8d5f033e587",
+      "transparent": true,
+      "alpha_bounds": [
+        14,
+        13,
+        86,
+        96
+      ],
+      "models": [
+        "Floor_1_1A",
+        "Bow_1_1_A"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/facilities/catapult.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "2b308a83bed45971b2ae851e49f4c9f7b8272fc98d90cdc7275b774eb9a40f95",
+      "transparent": true,
+      "alpha_bounds": [
+        24,
+        10,
+        80,
+        92
+      ],
+      "models": [
+        "Cart_1_A",
+        "Wheel_A",
+        "Plank_1_1",
+        "Bowl_2_2",
+        "EA_Env_Rock_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/facilities/healing_fountain.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "17a92a17fbfdf9c5fa3e3616079b9845624cacaa49e753be4a4d3e713b7507df",
+      "transparent": true,
+      "alpha_bounds": [
+        8,
+        19,
+        96,
+        97
+      ],
+      "models": [
+        "Floor_1_1A",
+        "Bowl_2_2",
+        "Crystal_2"
+      ]
+    }
+  ],
+  "license_files": [
+    "licenses/LICENSE_016.txt",
+    "licenses/LICENSE_019.txt",
+    "licenses/LICENSE_032.txt"
+  ],
+  "verification": "All outputs visually inspected; dimensions, SHA and transparent bounding boxes verified. No raw source models packaged."
+}

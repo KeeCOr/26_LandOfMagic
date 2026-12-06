@@ -1,0 +1,81 @@
+{
+  "created": "2026-11-18",
+  "creator": "Original task-authored deterministic synthesis",
+  "rights": "No third-party samples or copied melodies. Generated for this project.",
+  "generator": "scripts/generate_feedback_audio.py",
+  "sample_rate": 22050,
+  "channels": 1,
+  "bits": 16,
+  "assets": [
+    {
+      "file": "assets/audio/feedback/hit.wav",
+      "seconds": 0.15002267573696146,
+      "peak": 0.6053860090858811,
+      "rms": 0.16534568936076868,
+      "sha256": "885f4ae514c0c6201b17f62b998de009f7c1b089b266d88fc85b8355b7516e46"
+    },
+    {
+      "file": "assets/audio/feedback/death.wav",
+      "seconds": 0.32,
+      "peak": 0.6183572196521014,
+      "rms": 0.17724774672405094,
+      "sha256": "f1dd315fd60a2bfe4631bd2e55b7c6b40710c874d571cd706a1a6421595cb9ad"
+    },
+    {
+      "file": "assets/audio/feedback/launch.wav",
+      "seconds": 0.12997732426303854,
+      "peak": 0.5678703892254438,
+      "rms": 0.1514297521359834,
+      "sha256": "f6faf88e45267ef454ffdc3c695822b8045e22e99e7a7fdac26e34e4db8be53d"
+    },
+    {
+      "file": "assets/audio/feedback/slash.wav",
+      "seconds": 0.18,
+      "peak": 0.5985266785422847,
+      "rms": 0.1483860257731205,
+      "sha256": "07b1906b376c65789477ae7f9db24e922f49a243ed9d91ba2eef138e074bb442"
+    },
+    {
+      "file": "assets/audio/feedback/castle_hit.wav",
+      "seconds": 0.3,
+      "peak": 0.6036337370299342,
+      "rms": 0.16950007222483512,
+      "sha256": "3cba1f5fdccd1805b1d55052e185dd4485685d224bd700049553a58c4eda1a51"
+    },
+    {
+      "file": "assets/audio/feedback/heal.wav",
+      "seconds": 0.48,
+      "peak": 0.43976555458697353,
+      "rms": 0.1596770739800003,
+      "sha256": "35d12097ba994dd437e99107e68324c35b54bd72b62b2287b9fbd8c0a754a273"
+    },
+    {
+      "file": "assets/audio/feedback/deploy.wav",
+      "seconds": 0.34997732426303857,
+      "peak": 0.43747998123284393,
+      "rms": 0.15893224398152536,
+      "sha256": "ba68be60c34cd86c9a4ffdb14b66d9bf50d2fadbebbec4f92aa4e9329c59e4e5"
+    },
+    {
+      "file": "assets/audio/feedback/wave.wav",
+      "seconds": 0.5,
+      "peak": 0.43962515143905584,
+      "rms": 0.15980248413056417,
+      "sha256": "6840f64dfb92d4ea565a62d61ceab0709f62bc6ec93f22c4d47c0ae715cd1ba9"
+    },
+    {
+      "file": "assets/audio/feedback/victory.wav",
+      "seconds": 0.8499773242630385,
+      "peak": 0.4425736867450314,
+      "rms": 0.16057131788043935,
+      "sha256": "d6e331e807b5cb2083c266d24b98e39dd394e7b9697ff038cf7c5e43b7d40bc5"
+    },
+    {
+      "file": "assets/audio/feedback/defeat.wav",
+      "seconds": 0.8,
+      "peak": 0.44258397816612505,
+      "rms": 0.1604921545554989,
+      "sha256": "f71d4eec27391fcf4ecffedc5a6a05a440e5fe2b358260cff6944535cb8c5cda"
+    }
+  ]
+}

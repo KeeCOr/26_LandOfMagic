@@ -1,0 +1,15 @@
+extends GutTest
+const Model = preload("res://scripts/NpcGuideModel.gd")
+func test_only_ordered_accepted_game_actions_advance() -> void:
+	var model = Model.new()
+	assert_false(model.record("moved"))
+	assert_false(model.record("placed", false))
+	assert_eq(model.stage, 0)
+	assert_true(model.record("placed"))
+	assert_eq(model.stage, 1)
+	assert_false(model.record("next"))
+	assert_true(model.record("launched"))
+	assert_eq(model.stage, 2)
+	assert_true(model.record("moved"))
+	assert_eq(model.stage, 3)
+	assert_false(model.record("moved"))

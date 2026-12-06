@@ -1,0 +1,234 @@
+{
+  "project": "26_LM",
+  "specDocs": [
+    "docs/LivingMansion_기획서.md",
+    "docs/LivingMansion_기획서.html",
+    "docs/LivingMansion_GDD.md",
+    "docs/LivingMansion_GDD.html",
+    "docs/SCREEN_INDEX.md"
+  ],
+  "bgmIdentity20261104": {
+    "manifest": "docs/audio/BGM_IDENTITY_20261104.json",
+    "date": "2026-11-04",
+    "assets": [
+      {
+        "path": "assets/audio/identity-theme.ogg",
+        "bytes": 1448566,
+        "sha256": "b0c5e3a1efb56d3ebdc46a9219b7f52a7acd91d902c9e51865d8398a027d8fb5",
+        "title": "저택의 세 번째 종"
+      }
+    ],
+    "actualPlayback": "new persistent owner",
+    "executableUpdated": false
+  },
+  "creatorBundle20261106": {
+    "manifest": "assets/art/creator_bundle/SOURCE_MANIFEST.json",
+    "license": "assets/art/creator_bundle/LICENSE.txt",
+    "assets": [
+      {
+        "path": "assets/art/creator_bundle/backgrounds/foyer.png",
+        "bytes": 320463,
+        "sha256": "0a3ebfd7552f5d777484bc1e50bbcd82c46b1d318e2f35ba2b24d15599b267b9",
+        "dimensions": [
+          1600,
+          720
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/clues/clue_key.png",
+        "bytes": 16668,
+        "sha256": "17a910617dffdf775c970b71de5149af76a9d1ceea4bcb868115824ff72fe52f",
+        "dimensions": [
+          384,
+          384
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/clues/clue_letter.png",
+        "bytes": 19620,
+        "sha256": "6b4e638851c8a818bdad714adfb61d6161760b32c3df824bd363c4a0238b2d17",
+        "dimensions": [
+          384,
+          384
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/clues/clue_record.png",
+        "bytes": 25785,
+        "sha256": "2ae807e4fdcb34bd422045108c92edc05bb32948936dc620a5a5aa444f12e8d8",
+        "dimensions": [
+          384,
+          384
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/rooms/cellar.png",
+        "bytes": 346922,
+        "sha256": "ef8599ffadfb0370ebd754b06614f981c16020503287c4b58a4cac5410d76dd2",
+        "dimensions": [
+          1600,
+          720
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/rooms/parlor.png",
+        "bytes": 299255,
+        "sha256": "ee895e0a54174784c771520dd4b6e0d4efb5dea25da71d3d481a05d07a3e12e4",
+        "dimensions": [
+          1600,
+          720
+        ]
+      },
+      {
+        "path": "assets/art/creator_bundle/rooms/study.png",
+        "bytes": 324991,
+        "sha256": "8c0a40b4ee1d4a7d1f52e0e79e69e49c7abf6f203e4adaa8ecf4c05cbdf7a25a",
+        "dimensions": [
+          1600,
+          720
+        ]
+      }
+    ],
+    "runtime": "scenes/exploration/MansionExploration.gd",
+    "rules_changed": false,
+    "verification": "v0.2.2 final EXE: GUT14; packed room11; expansion11; 3-size layout0fail; native640 full3room+upgrade/back,1440 menu/room; 7image+2license+manifest bytes matched",
+    "executable_sha256": "50aec231b57cb7b2a04601f799904d6baef8f19476737208a115029799c9fc4d",
+    "used_model_count": 38,
+    "added_model_variants": [
+      "Arch_2A",
+      "Book_1_2",
+      "Book_1_3",
+      "Book_6",
+      "Cage_1",
+      "CandleHolder_1_1",
+      "Candle_1",
+      "Chain_1_1",
+      "Cup_2_1",
+      "EA_Prop_Cont_Box_01a",
+      "EA_Prop_Cont_Box_02a",
+      "EA_Prop_Fur_Shelf_01a",
+      "EA_lampStreet_end_01a",
+      "Key_1_1",
+      "Pilar_1_1A",
+      "Plate_1_1",
+      "Potion_1_1",
+      "Potion_2_1",
+      "SkullCandle",
+      "Stool_1",
+      "Sztandar1_3",
+      "Wall_Door",
+      "Wardrobe_2"
+    ],
+    "additional_license": "assets/art/creator_bundle/LICENSE_SWAMPARCH.txt",
+    "executable_version": "0.2.2"
+  },
+  "originalCombatRestoration20261107": {
+    "manifest": "assets/art/creator_bundle/COMBAT_SOURCE_MANIFEST.json",
+    "active_derived_pngs": 7,
+    "purchased_models": 9,
+    "packs": [
+      "019",
+      "032"
+    ],
+    "runtime_roles": [
+      "moving castle",
+      "battlefield",
+      "menu/meta backdrop",
+      "mana orb",
+      "spike fence",
+      "tree",
+      "rock"
+    ],
+    "legacy_exploration": "Preserved but removed from main play entry",
+    "hero_siege_healing_art": "Existing appropriate sprites retained"
+  },
+  "purchasedCombatExpansion20261107": {
+    "version": "0.3.1",
+    "source_models": 22,
+    "source_files": 23,
+    "packs": [
+      "006",
+      "016",
+      "019",
+      "032"
+    ],
+    "new_runtime_pngs": 18,
+    "roles": {
+      "heroes": 5,
+      "facilities": 3,
+      "environment": 10
+    },
+    "manifests": [
+      "assets/art/creator_bundle/reinforcements/HERO_SOURCE_MANIFEST.json",
+      "assets/art/creator_bundle/reinforcements/FACILITY_SOURCE_MANIFEST.json",
+      "assets/art/creator_bundle/reinforcements/ENV_SOURCE_MANIFEST.json"
+    ],
+    "retained_art": "Existing moving castle/backdrop/mana orb/spike fence retained; original enemy silhouettes retained because inspected purchased humans do not fit goblin/orc roles.",
+    "rules": "Only visual references and noncollision meadow decoration changed; combat/economy/save behavior retained.",
+    "verification": {
+      "gut_tests_passed": 28,
+      "headless_flow_checks_passed": 647,
+      "asset_checks_passed": 62,
+      "packed_hashes_passed": 25,
+      "full_combat": "8x/480Hz, victory,HP100,gold350",
+      "native_visual": "pending_windows_unlock",
+      "final_exe_sha256": "405afb9ca837ac4741bb04ca635348a78eef33a47b44a0506c7cf2d03aa2158f"
+    }
+  },
+  "combatFeedback20261118": {
+    "manifest": "assets/audio/feedback/manifest.json",
+    "generator": "scripts/generate_feedback_audio.py",
+    "runtime": "autoloads/Feedback.gd",
+    "vfx": "scripts/CombatEffect.gd",
+    "newWavs": 10,
+    "tests": "tests/audio_feedback_smoke.gd",
+    "status": "final_embedded_resources_verified",
+    "release": {
+      "projectId": "LivingMansion",
+      "version": "0.3.3",
+      "preview": false,
+      "sha256": "ea7cbbf30324c327cadf6e8747f9d5b709e5eab4268d44c57a081f666ce983a0",
+      "artifact": "D:\\CodexOutputs\\LivingMansion\\LivingMansion.exe",
+      "deliveredAt": "2026-11-18T14:05:00.822Z"
+    }
+  },
+  "generatedCombatArt20261121": {
+    "manifest": "assets/art/AI_GENERATED_COMBAT_ASSET_MANIFEST.json",
+    "version": "0.3.5",
+    "runtime": {
+      "enemy_art": "autoloads/ArtLibrary.gd enemy/boss mappings",
+      "projectile": "assets/art/effects/projectile_bolt.png",
+      "combat_effects": "scripts/CombatEffect.gd Sprite2D mapping"
+    },
+    "assets": 9,
+    "rules_changed": false,
+    "verification": {
+      "source_art_smoke_checks": 39,
+      "reinforcement_art_smoke_checks": 62,
+      "audio_feedback_smoke_checks": 80,
+      "gut": "30 tests, 95 asserts",
+      "packed_art_smoke_checks": 39,
+      "native_visual": "EXE menu->stage1->archer placement->battle->mage level-up observed with Dummy audio"
+    },
+    "release": {
+      "projectId": "LivingMansion",
+      "version": "0.3.5",
+      "preview": false,
+      "artifact": "D:\\CodexOutputs\\LivingMansion\\LivingMansion.exe",
+      "metadata": "D:\\CodexOutputs\\LivingMansion\\current-release.json"
+    }
+  },
+  "firstScene20261201": {
+    "source": "User-provided authenticated Drive improvement brief and side-by-side project images, 2026-12-01",
+    "acquisition": "none; retained existing purchased project-local assets and native procedural Godot geometry/drawing",
+    "assetPathsChanged": false,
+    "files": [
+      "scenes/game/castle/Castle.gd",
+      "scenes/game/castle/Slot.gd",
+      "scenes/game/units/Hero.gd",
+      "scenes/game/units/Facility.gd"
+    ],
+    "humanVisualAcceptance": "unverified",
+    "threeNoviceParticipantTest": "not performed"
+  }
+}

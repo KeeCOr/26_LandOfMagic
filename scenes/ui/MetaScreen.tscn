@@ -24,7 +24,7 @@ text = "영구 업그레이드"
 horizontal_alignment = 1
 
 [node name="GoldLabel" type="Label" parent="VBoxContainer"]
-text = "보유 골드: 0"
+text = "0"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
 custom_minimum_size = Vector2(0, 300)

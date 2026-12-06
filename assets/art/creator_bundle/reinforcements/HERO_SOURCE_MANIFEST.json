@@ -1,0 +1,180 @@
+{
+  "created_at": "2026-11-07",
+  "purpose": "Additional purchased assets applied to original moving-castle auto-combat GDD: five distinguishable hero sprites.",
+  "source_spec": "docs/superpowers/specs/2026-05-14-LM-design.md",
+  "provenance": [
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Weapons/Bow_1_1_A.glb",
+      "model_sha256": "34221f77a65529ee484d237d2ba64a074f4ec59d9f5eaaa977d23c65a16a8ec8"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Weapons/DruidStaff_1_1_A.glb",
+      "model_sha256": "2730c4634272071c87c75406157ea61b4a7f3a0cf6174bd6a0bf4d006a13fbcc"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Weapons/Sword_1_A.glb",
+      "model_sha256": "6aacdb38aa41161a7389cb6c00be9e060b48bc2417a75e70565ecd88f156230c"
+    },
+    {
+      "pack": "019",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\019\\Medieval Megapack - Low Poly.zip",
+      "archive_sha256": "d8bd09e59979e5ca695a9ecb8ff17475d42fa655afaf1942f5f2940bf4a2db82",
+      "member": "gLTF/Weapons/Shield_1_A.glb",
+      "model_sha256": "306b3bd774bb8e84e925d174d8fc2d414ac4df058d0f9dc16a570529d8aa5394"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Book_1_1.glb",
+      "model_sha256": "a389b1385290a48827fc1b1f6a805fe4e4aadb4f0f4823a00942846a01e64a19"
+    },
+    {
+      "pack": "032",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\032\\DUNGEON EXPORT.zip",
+      "archive_sha256": "f246709fe27549bf6b8fd13fbdb1b9df2bea2d1189cec66bac3502151116617a",
+      "member": "DUNGEON EXPORT/gLTF/Other/Potion_1_1.glb",
+      "model_sha256": "5184a057f739ed8a1d2b17669673432b38854b633c6e188ce741d738ca910d13"
+    },
+    {
+      "pack": "006",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\006\\Character#1.zip",
+      "archive_sha256": "f123a13a15738476ae93ca809645bb14ac9fd24a0b03b9b285afc6f58cebd72c",
+      "member": "Character#1/Model/EA_C_Villager_Male.fbx",
+      "model_sha256": "be8318319425d7d00e03f6704364aabb96de05b38607630f4b4684b1600a779b"
+    },
+    {
+      "pack": "006",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\006\\Character#1.zip",
+      "archive_sha256": "f123a13a15738476ae93ca809645bb14ac9fd24a0b03b9b285afc6f58cebd72c",
+      "member": "Character#1/Textures/EA_Character_Male_Villager_palette.png",
+      "model_sha256": "e689b705dbf6de640e72646ecb25314e244fb794855f362f5e0b43520f5cb79c"
+    }
+  ],
+  "outputs": [
+    {
+      "role": "archer",
+      "file": "res://assets/art/creator_bundle/reinforcements/heroes/archer.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "f33cf713c9996e649855451d6ccbff5c71bbcbecb72eb95dc54effb6db6774f4",
+      "transparent": true,
+      "alpha_bbox": [
+        23,
+        17,
+        102,
+        96
+      ],
+      "sources": [
+        "EA_C_Villager_Male.fbx",
+        "EA_Character_Male_Villager_palette.png",
+        "Bow_1_1_A.glb"
+      ]
+    },
+    {
+      "role": "mage",
+      "file": "res://assets/art/creator_bundle/reinforcements/heroes/mage.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "a5cb0f0c4b8e426ba17ce2887f3549b53f4c233ca4ded4b26aa77df33a8b6b87",
+      "transparent": true,
+      "alpha_bbox": [
+        23,
+        7,
+        86,
+        100
+      ],
+      "sources": [
+        "EA_C_Villager_Male.fbx",
+        "EA_Character_Male_Villager_palette.png",
+        "DruidStaff_1_1_A.glb"
+      ]
+    },
+    {
+      "role": "knight",
+      "file": "res://assets/art/creator_bundle/reinforcements/heroes/knight.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "0d9cfafb5a91745c9dbfeb9572ede950a8e10c6ffedd8a4e27829be248f04976",
+      "transparent": true,
+      "alpha_bbox": [
+        12,
+        17,
+        79,
+        96
+      ],
+      "sources": [
+        "EA_C_Villager_Male.fbx",
+        "EA_Character_Male_Villager_palette.png",
+        "Shield_1_A.glb",
+        "Sword_1_A.glb"
+      ]
+    },
+    {
+      "role": "priest",
+      "file": "res://assets/art/creator_bundle/reinforcements/heroes/priest.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "406670075e1cde34314f300d6bbdbb6510e16f5e3d1fc1b95f987271ff74640d",
+      "transparent": true,
+      "alpha_bbox": [
+        17,
+        17,
+        84,
+        100
+      ],
+      "sources": [
+        "EA_C_Villager_Male.fbx",
+        "EA_Character_Male_Villager_palette.png",
+        "Book_1_1.glb",
+        "DruidStaff_1_1_A.glb"
+      ]
+    },
+    {
+      "role": "alchemist",
+      "file": "res://assets/art/creator_bundle/reinforcements/heroes/alchemist.png",
+      "dimensions": [
+        104,
+        104
+      ],
+      "sha256": "ebadd55165da0f3411c862f81d235c49f59699eff8348749fc66b6e2dd68b0fd",
+      "transparent": true,
+      "alpha_bbox": [
+        23,
+        12,
+        79,
+        96
+      ],
+      "sources": [
+        "EA_C_Villager_Male.fbx",
+        "EA_Character_Male_Villager_palette.png",
+        "Potion_1_1.glb"
+      ]
+    }
+  ],
+  "derivation": "Godot4.6 native FBX ufbx import and orthographic3D render. Modular male villager base with chosen clothes/beards and posed arms. Deliberate derived cute proportions: headbone1.9x, bodywidth1.4x, overallheight0.88x and thighlength0.83x; purchased sourcefiles unchanged. Recolored role vests and purchased RGPoly bow/staff/sword/shield/book/potion props. Simple original procedural wizard/alchemist hats lowered to fit stylized heads. Props remain uniformly scaled, with separate alignment.",
+  "license_evidence": {
+    "006": "licenses/LICENSE_006_PUBLISHER_EVIDENCE.json",
+    "019": "licenses/LICENSE_019.txt",
+    "032": "licenses/LICENSE_032.txt"
+  },
+  "render_source_local": "D:\\CodexWork\\26_LM\\asset-expansion-20261107\\characters\\render.gd",
+  "verification": "Five104x104PNG outputs visually inspected afterstylization; bodyvisibleapproximately70px/headapproximately15px, consistentfootline, allroleprops distinguishable. Transparentbackground andmargin verified. No sourceFBX/GLB packaged; femaleFBX andhumanbasedenemyrecolors excluded."
+}

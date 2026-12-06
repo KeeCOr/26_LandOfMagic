@@ -1,0 +1,266 @@
+{
+  "created_at": "2026-11-07",
+  "purpose": "Original moving-castle defense asset expansion requested by user",
+  "source_spec": "docs/superpowers/specs/2026-05-14-LM-design.md",
+  "derivation": "Nine purchased meadow models rendered as nine transparent decorations and one seamless-periodic ground composition. Soft procedural grass color variation; original leaf/rock/flower geometry and materials retained. World sprites have no collision and stay behind combat actors.",
+  "renderer": "Godot4.3 native OpenGL; projection bounds framed with18%margin; source models preserved",
+  "render_source_local": "D:\\CodexWork\\26_LM\\asset-expansion-20261107\\environment-render\\render.gd",
+  "provenance": [
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EM_Tree1a_PRE.glb",
+      "model_sha256": "63d4786be9bad71b8ea503198189276e88d088bebf7c119ef600ddfaba7aeff2",
+      "local_file": "EM_Tree1a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EM_Tree2a_PRE.glb",
+      "model_sha256": "f8288c57c6073cbe03c0fc97e9cc9c7dad8b94131dabfa9938beeeecf501c170",
+      "local_file": "EM_Tree2a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_Env_Rock_01a_PRE.glb",
+      "model_sha256": "753c5fe8694d64c802b5dad152b6a520f1b740429d4aa3de8a9568b02cd69111",
+      "local_file": "EA_Env_Rock_01a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_Env_Rock_02b_PRE.glb",
+      "model_sha256": "ef538d2e385d267e3c5bf4d06d4cfa162895649bd51a83ee74dedb3f95131bf2",
+      "local_file": "EA_Env_Rock_02b_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_M_Env_Bush_BerryDome_01a_PRE.glb",
+      "model_sha256": "31b283065b496ef9b907fe5e2be7af940347668b93a905eb2c2986753da0d56a",
+      "local_file": "EA_M_Env_Bush_BerryDome_01a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_M_Env_Flower_Cluster_01a_PRE.glb",
+      "model_sha256": "72dc86eddaf40add040f18ddf9be378e8c1a9bb0593e38b087af016d76c6e18b",
+      "local_file": "EA_M_Env_Flower_Cluster_01a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_M_Env_Grass_01a_PRE.glb",
+      "model_sha256": "ca8829e4d2da8690239f0700459c03ca545ee7b0536936289ee0e291e6ddf859",
+      "local_file": "EA_M_Env_Grass_01a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_Env_Branch_03a_PRE.glb",
+      "model_sha256": "b42356a02f9c3f9f4ed68c895bfd9f1b5a0293664a84496c9451cdfa316f29e0",
+      "local_file": "EA_Env_Branch_03a_PRE.glb"
+    },
+    {
+      "pack": "016",
+      "archive": "D:\\CodexWork\\40_OS\\assets\\creator-bundle\\all\\016\\GLB.zip",
+      "archive_sha256": "ff0dd058ac677535c33a4812b7b223c86eac79d4249e002b060caf8c29d432fe",
+      "member": "glTF/EA_M_Env_TallGrass_01a_PRE.glb",
+      "model_sha256": "e231ce773961d8f8275da20400ff9317c165343fb39b017e42ec5f4f8f1464fd",
+      "local_file": "EA_M_Env_TallGrass_01a_PRE.glb"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/tree_broad.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "d74e7821fb8c14941b782fece6c6bde761fc9f99ab13883b861c61e7f50c76c2",
+      "transparent": true,
+      "alpha_bounds": [
+        72,
+        42,
+        181,
+        218
+      ],
+      "models": [
+        "EM_Tree1a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/tree_slender.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "efa48209472ca98c600e1325c4c6dcc53f6f1b00a441b94f0962cef7c65faad5",
+      "transparent": true,
+      "alpha_bounds": [
+        77,
+        42,
+        186,
+        222
+      ],
+      "models": [
+        "EM_Tree2a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/rock_round.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "e5d0c29d36b21b9644df549f37ccb282e4dd3502a929781d7f664a3a0f61245d",
+      "transparent": true,
+      "alpha_bounds": [
+        47,
+        67,
+        213,
+        188
+      ],
+      "models": [
+        "EA_Env_Rock_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/rock_cluster.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "7bfde2c0958c694e836bbc8fd02d6e23a8ecf1973a90fe364ffda43f189f90a0",
+      "transparent": true,
+      "alpha_bounds": [
+        49,
+        76,
+        225,
+        180
+      ],
+      "models": [
+        "EA_Env_Rock_02b_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/berry_bush.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "5bb846f09a5ae326347007d6ced446e3455741465d995b6d3782d8f585588a3b",
+      "transparent": true,
+      "alpha_bounds": [
+        53,
+        56,
+        195,
+        197
+      ],
+      "models": [
+        "EA_M_Env_Bush_BerryDome_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/flowers.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "128621e1f0629166f80797da4126c587f2d86c0eda02484a625e69ecbb5324b1",
+      "transparent": true,
+      "alpha_bounds": [
+        27,
+        66,
+        220,
+        194
+      ],
+      "models": [
+        "EA_M_Env_Flower_Cluster_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/grass.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "4b87c5f17c241b1d140f1b6ac15530e1bf0b911791724ecc93c9d04b70c81613",
+      "transparent": true,
+      "alpha_bounds": [
+        104,
+        54,
+        154,
+        234
+      ],
+      "models": [
+        "EA_M_Env_TallGrass_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/soil_patch.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "c4ad3a9d27875f896124bb2651bf7bf4410784885be3b347bcd090a54eacee0c",
+      "transparent": true,
+      "alpha_bounds": [
+        45,
+        79,
+        216,
+        181
+      ],
+      "models": [
+        "EA_M_Env_Grass_01a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/branch.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "sha256": "558cfdd09c40645ae4c9c220fb827b148105d2a8a4bcea2605c613205284fd8e",
+      "transparent": true,
+      "alpha_bounds": [
+        24,
+        101,
+        200,
+        186
+      ],
+      "models": [
+        "EA_Env_Branch_03a_PRE"
+      ]
+    },
+    {
+      "file": "res://assets/art/creator_bundle/reinforcements/environment/battlefield.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "025da0f507ef1072ffc09657c1474723480e2684aa3f52666b94d4eac1b4ca0a",
+      "transparent": false,
+      "alpha_bounds": null,
+      "models": [
+        "EA_M_Env_Flower_Cluster_01a_PRE",
+        "EA_Env_Rock_02b_PRE",
+        "EA_M_Env_TallGrass_01a_PRE",
+        "EA_M_Env_Grass_01a_PRE"
+      ]
+    }
+  ],
+  "license_files": [
+    "licenses/LICENSE_016.txt"
+  ],
+  "verification": "All outputs visually inspected; dimensions, SHA and transparent bounding boxes verified. No raw source models packaged."
+}

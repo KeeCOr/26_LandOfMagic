@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0.0",
+  "game_id": "game-26",
+  "number": 26,
+  "name": "LivingMansion",
+  "source_root": "C:/work/project-resume/games/26_LM",
+  "gdd_files": [
+    "C:/work/project-resume/games/26_LM/docs/LivingMansion_GDD.html",
+    "C:/work/project-resume/games/26_LM/docs/LivingMansion_기획서.md",
+    "C:/work/project-resume/games/26_LM/docs/LivingMansion_기획서.html",
+    "C:/work/project-resume/games/26_LM/docs/LivingMansion_GDD.md"
+  ],
+  "status": {
+    "spec": "applied_to_gdd",
+    "runtime_added_this_task": true,
+    "pivot_execution": "generated_runtime_qa",
+    "source_integration": "implemented_verified",
+    "final_executable_updated": true
+  },
+  "core_loop": "원본 2026-05-14 디자인 및 2026-11-07 사용자 정정에 따른 이동하는 성·영웅/시설 자동전투. 탐색/단서 씬은 역사.",
+  "run_unit": "배치 후 실제 전투 씬 진입부터 성 파괴/스테이지 완료까지",
+  "existing_measurement": [
+    "GameState의 level_up_triggered/castle_died/wave_cleared/stage_cleared 신호는 실제 전투 상태 이벤트다.",
+    "Game.gd run_finished 가드는 종결 중복을 막는다. 웨이브/클리어 보상이 현재 run gold에 반영된다.",
+    "SaveData의 user://lm_save.json은 meta_upgrades/unlocked_stages/total_gold 최신 상태만 저장한다. 분석 이력은 아니다."
+  ],
+  "events": [
+    {
+      "name": "wave_started",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "wave_started"
+      },
+      "fields": {
+        "wave_id": "string",
+        "stage_id": "string",
+        "wave": "number"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "wave_ended",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "wave_ended"
+      },
+      "fields": {
+        "wave_id": "string",
+        "stage_id": "string",
+        "wave": "number",
+        "outcome": "string"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "levelup_offered",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "levelup_offered"
+      },
+      "fields": {
+        "choice_id": "string",
+        "unit_id": "string",
+        "stage_id": "string"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "levelup_selected",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "levelup_selected"
+      },
+      "fields": {
+        "choice_id": "string",
+        "unit_id": "string",
+        "stage_id": "string",
+        "action": "string"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "gold_transaction",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "gold_transaction"
+      },
+      "fields": {
+        "transaction_id": "string",
+        "ledger": "string",
+        "reason": "string",
+        "before": "number",
+        "delta": "number",
+        "after": "number",
+        "stage_id": "string"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "run_ended",
+      "status": "implemented",
+      "trigger": "관찰된 결과 전이 시 1회; 중복 end 무시",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "run_ended"
+      },
+      "fields": {
+        "reason": "string",
+        "stage_id": "string",
+        "outcome": "string",
+        "elapsed_ms": "number"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "session_started",
+      "status": "implemented",
+      "trigger": "검증 후 실제 상태가 반영된 소스 훅",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "session_started"
+      },
+      "fields": {},
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "collector_health",
+      "status": "implemented",
+      "trigger": "수집 손실/오류 진단",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "collector_health"
+      },
+      "fields": {
+        "dropped_events": "number",
+        "invalid_events": "number",
+        "persistence_errors": "number",
+        "retained_events": "number"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    },
+    {
+      "name": "run_started",
+      "status": "implemented",
+      "trigger": "실제 플레이 상태 시작 시 1회",
+      "hook": {
+        "file": "autoloads/RunMetrics.gd",
+        "symbol": "run_started"
+      },
+      "fields": {
+        "mode_id": "string",
+        "difficulty_id": "string",
+        "stage_id": "string",
+        "previous_run_id": "string"
+      },
+      "dedupe": "(game_id,event_id). run_ended는 collector의 run map으로 중복 방지."
+    }
+  ],
+  "runtime_event_schemas": {
+    "wave_started": {
+      "wave_id": "string",
+      "stage_id": "string",
+      "wave": "number"
+    },
+    "wave_ended": {
+      "wave_id": "string",
+      "stage_id": "string",
+      "wave": "number",
+      "outcome": "string"
+    },
+    "levelup_offered": {
+      "choice_id": "string",
+      "unit_id": "string",
+      "stage_id": "string"
+    },
+    "levelup_selected": {
+      "choice_id": "string",
+      "unit_id": "string",
+      "stage_id": "string",
+      "action": "string"
+    },
+    "gold_transaction": {
+      "transaction_id": "string",
+      "ledger": "string",
+      "reason": "string",
+      "before": "number",
+      "delta": "number",
+      "after": "number",
+      "stage_id": "string"
+    },
+    "run_ended": {
+      "reason": "string",
+      "stage_id": "string",
+      "outcome": "string",
+      "elapsed_ms": "number"
+    },
+    "session_started": {},
+    "collector_health": {
+      "dropped_events": "number",
+      "invalid_events": "number",
+      "persistence_errors": "number",
+      "retained_events": "number"
+    },
+    "run_started": {
+      "mode_id": "string",
+      "difficulty_id": "string",
+      "stage_id": "string",
+      "previous_run_id": "string"
+    }
+  },
+  "source_hooks": [
+    {
+      "stage": "start",
+      "file": "autoloads/GameState.gd",
+      "symbol": "reset_run",
+      "line": 36,
+      "note": ""
+    },
+    {
+      "stage": "combat",
+      "file": "scenes/game/Game.gd",
+      "symbol": "_ready / first wave",
+      "line": 19,
+      "note": ""
+    },
+    {
+      "stage": "wave",
+      "file": "scenes/game/Game.gd",
+      "symbol": "wave cleared / all waves cleared",
+      "line": 90,
+      "note": ""
+    },
+    {
+      "stage": "decision",
+      "file": "scenes/game/Game.gd",
+      "symbol": "level-up choice resolution",
+      "line": 138,
+      "note": ""
+    },
+    {
+      "stage": "resource",
+      "file": "autoloads/SaveData.gd",
+      "symbol": "try_upgrade / add_gold",
+      "line": 59,
+      "note": ""
+    },
+    {
+      "stage": "result",
+      "file": "scenes/game/Game.gd",
+      "symbol": "_finish_run",
+      "line": 113,
+      "note": ""
+    },
+    {
+      "stage": "damage",
+      "file": "autoloads/GameState.gd",
+      "symbol": "take_castle_damage / heal_castle",
+      "line": 132,
+      "note": ""
+    }
+  ],
+  "metrics": [
+    {
+      "id": "wave_clear",
+      "question": "해결 웨이브 클리어 비율",
+      "source_events": [
+        "wave_ended"
+      ],
+      "analysis_unit": "committed event; 선택은 한 제시 옵션/확정 건, 런은 run_id",
+      "filter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "wave_ended [params.outcome=\"clear\"; DISTINCT event_id] 건수",
+      "denominator": "wave_ended [추가 조건 없음; DISTINCT event_id] 건수",
+      "unit": "ratio",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "limitations": [
+        "관찰된 사건의 연관 집계이며 인과 추정이나 KPI 목표 달성을 뜻하지 않는다."
+      ],
+      "calculation": {
+        "kind": "ratio",
+        "numerator": {
+          "event": "wave_ended",
+          "where": {
+            "params.outcome": "clear"
+          }
+        },
+        "denominator": {
+          "event": "wave_ended"
+        }
+      }
+    },
+    {
+      "id": "growth_choice",
+      "question": "유닛 제시 대비 성장 선택률",
+      "source_events": [
+        "levelup_selected",
+        "levelup_offered"
+      ],
+      "analysis_unit": "committed event; 선택은 한 제시 옵션/확정 건, 런은 run_id",
+      "filter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "levelup_selected [추가 조건 없음; DISTINCT event_id] 건수",
+      "denominator": "levelup_offered [추가 조건 없음; DISTINCT event_id] 건수",
+      "unit": "ratio",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "limitations": [
+        "관찰된 사건의 연관 집계이며 인과 추정이나 KPI 목표 달성을 뜻하지 않는다."
+      ],
+      "calculation": {
+        "kind": "ratio",
+        "numerator": {
+          "event": "levelup_selected"
+        },
+        "denominator": {
+          "event": "levelup_offered"
+        }
+      }
+    },
+    {
+      "id": "gold_flow",
+      "question": "런/영구 골드 원장 순변화",
+      "source_events": [
+        "gold_transaction"
+      ],
+      "analysis_unit": "committed event; 선택은 한 제시 옵션/확정 건, 런은 run_id",
+      "filter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "gold_transaction [추가 조건 없음; DISTINCT event_id]의 유효 숫자 params.delta 합계",
+      "denominator": "1 (합계)",
+      "unit": "gold",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "limitations": [
+        "run 정산과 meta 수령은 다른 원장이므로 두 원장을 합쳐 신규획득으로 계산하지 않는다."
+      ],
+      "calculation": {
+        "kind": "sum",
+        "event": "gold_transaction",
+        "field": "params.delta"
+      }
+    },
+    {
+      "id": "stage_wins",
+      "question": "해결 스테이지 승리 비율",
+      "source_events": [
+        "run_ended"
+      ],
+      "analysis_unit": "committed event; 선택은 한 제시 옵션/확정 건, 런은 run_id",
+      "filter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "run_ended [params.outcome=\"win\"; DISTINCT event_id] 건수",
+      "denominator": "run_ended [추가 조건 없음; DISTINCT event_id] 건수",
+      "unit": "ratio",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "limitations": [
+        "관찰된 사건의 연관 집계이며 인과 추정이나 KPI 목표 달성을 뜻하지 않는다."
+      ],
+      "calculation": {
+        "kind": "ratio",
+        "numerator": {
+          "event": "run_ended",
+          "where": {
+            "params.outcome": "win"
+          }
+        },
+        "denominator": {
+          "event": "run_ended"
+        }
+      }
+    }
+  ],
+  "pivots": [
+    {
+      "id": "pivot_wave_clear",
+      "question": "해결 웨이브 클리어 비율",
+      "source_metrics": [
+        "wave_clear"
+      ],
+      "rows": [
+        "build_id",
+        "params.stage_id"
+      ],
+      "columns": [
+        "params.wave"
+      ],
+      "values": [
+        "wave_clear"
+      ],
+      "filters": [
+        "environment",
+        "actor_type",
+        "from_utc",
+        "to_utc"
+      ]
+    },
+    {
+      "id": "pivot_growth_choice",
+      "question": "유닛 제시 대비 성장 선택률",
+      "source_metrics": [
+        "growth_choice"
+      ],
+      "rows": [
+        "build_id",
+        "params.unit_id"
+      ],
+      "columns": [
+        "params.stage_id"
+      ],
+      "values": [
+        "growth_choice"
+      ],
+      "filters": [
+        "environment",
+        "actor_type",
+        "from_utc",
+        "to_utc"
+      ]
+    },
+    {
+      "id": "pivot_gold_flow",
+      "question": "런/영구 골드 원장 순변화",
+      "source_metrics": [
+        "gold_flow"
+      ],
+      "rows": [
+        "build_id",
+        "params.ledger"
+      ],
+      "columns": [
+        "params.reason"
+      ],
+      "values": [
+        "gold_flow"
+      ],
+      "filters": [
+        "environment",
+        "actor_type",
+        "from_utc",
+        "to_utc"
+      ]
+    },
+    {
+      "id": "pivot_stage_wins",
+      "question": "해결 스테이지 승리 비율",
+      "source_metrics": [
+        "stage_wins"
+      ],
+      "rows": [
+        "build_id",
+        "params.stage_id"
+      ],
+      "columns": [],
+      "values": [
+        "stage_wins"
+      ],
+      "filters": [
+        "environment",
+        "actor_type",
+        "from_utc",
+        "to_utc"
+      ]
+    }
+  ],
+  "implementation_plan": [
+    "공통 allowlist 수집기를 로컬 복사하여 상태 커밋에 연결: 이번 변경 적용.",
+    "실제 소스 메서드/플레이 경로를 QA/automation으로 실행하고 JSONL 내보내기 및 스키마 검증.",
+    "aggregate.py로 선언된 4개 지표와 행/열 피벗 CSV를 계산하고 0분모·중복·미종결·QA 분리 확인.",
+    "현재 빌드 경로로 검증하며 최종 EXE 반영 여부는 verification/status에 별도 기록."
+  ],
+  "validation_cases": [
+    "한 실제 시작에 run_started 1개, 재시도는 새 run_id",
+    "거절된 소비/선택은 성공 이벤트로 기록하지 않음",
+    "중복 결과에 종결 1개, 종료 없는 시도는 unresolved",
+    "스키마 외 필드/비정상 숫자 거절, bounded 저장 오류가 게임을 중단하지 않음",
+    "QA 이벤트만으로 만든 표는 사람 성과로 해석하지 않음"
+  ],
+  "limitations": [
+    "software-26_LM BRIEF의 탐색 요약은 현행 루프와 충돌하므로 제외했다. living-mansion 상세와 원본 디자인/실제 main_scene가 우선.",
+    "동시 문서 작업이 있는 프로젝트. 최종 적용 전에 현재 MD/HTML 재독해 후 좁은 append만 허용.",
+    "로컬 최근 세션 한도 밖 기록은 복원할 수 없다. 로그 없음/분모0은 null. D1/D7/DAU는 지속 식별자가 없어 계산하지 않는다.",
+    "elapsed_ms는 단조 시각 차이이며 pause 포함. active play time 지표로 부르지 않는다."
+  ],
+  "proposed_followups": [
+    {
+      "id": "wave_survival",
+      "name": "편성과 웨이브 진행",
+      "question": "어느 웨이브/배치에서 성이 파괴되는가?",
+      "events": [
+        "wave_started",
+        "wave_ended"
+      ],
+      "grain": "wave",
+      "eligibleFilter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "clear인 (run_id,wave) 수",
+      "denominator": "clear 또는 castle_destroyed로 해결된 (run_id,wave) 수",
+      "unit": "비율",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "segments": [
+        "stage_id",
+        "wave",
+        "slot_units"
+      ],
+      "abandonment": "명시적 메뉴 복귀/포기/연결 종료만 관찰된 quit/disconnect로 기록. 종결 없는 시도는 unresolved/censored이며 실패로 추정하지 않는다. 일시정지·백그라운드는 active_duration_ms에서 제외. 임의 이탈 시간 기준 없음.",
+      "interpretation": "미종결 웨이브 별도. 편성의 상관관계를 승리 원인으로 단정하지 않는다.",
+      "status": "proposed_not_implemented"
+    },
+    {
+      "id": "levelup_choice",
+      "name": "레벨업 선택률",
+      "question": "성장 기회에서 배치와 기존 유닛 강화 중 무엇을 선택하는가?",
+      "events": [
+        "levelup_offered",
+        "levelup_selected"
+      ],
+      "grain": "choice",
+      "eligibleFilter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "unit_id/action별 선택된 choice_id 수",
+      "denominator": "해당 unit_id가 실제 제시된 choice_id 수",
+      "unit": "비율",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "segments": [
+        "wave",
+        "unit_id",
+        "action"
+      ],
+      "abandonment": "명시적 메뉴 복귀/포기/연결 종료만 관찰된 quit/disconnect로 기록. 종결 없는 시도는 unresolved/censored이며 실패로 추정하지 않는다. 일시정지·백그라운드는 active_duration_ms에서 제외. 임의 이탈 시간 기준 없음.",
+      "interpretation": "배치 가능한 빈 슬롯 등 선택 가능 조건을 offered에서 확인해야 한다.",
+      "status": "proposed_not_implemented"
+    },
+    {
+      "id": "gold_economy",
+      "name": "런·영구 골드 흐름",
+      "question": "정비 비용과 영구 강화가 어떤 보상에서 충당되는가?",
+      "events": [
+        "gold_transaction"
+      ],
+      "grain": "transaction",
+      "eligibleFilter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "ledger/reason별 delta 합계; heal effective_hp 합계",
+      "denominator": "고유 transaction_id 수; 회복 효율은 heal 지출 절댓값",
+      "unit": "골드/건, HP/골드",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "segments": [
+        "ledger",
+        "reason"
+      ],
+      "abandonment": "명시적 메뉴 복귀/포기/연결 종료만 관찰된 quit/disconnect로 기록. 종결 없는 시도는 unresolved/censored이며 실패로 추정하지 않는다. 일시정지·백그라운드는 active_duration_ms에서 제외. 임의 이탈 시간 기준 없음.",
+      "interpretation": "런 시작 지급 골드를 영구 획득으로 합치지 않는다. run→meta 정산을 신규 보상과 중복 집계하지 않는다.",
+      "status": "proposed_not_implemented"
+    },
+    {
+      "id": "run_outcomes",
+      "name": "성채 스테이지 종결",
+      "question": "현재 핵심 시도가 어디까지 끝나고 무엇 때문에 종료되는가?",
+      "events": [
+        "run_started",
+        "run_ended"
+      ],
+      "grain": "run",
+      "eligibleFilter": "actor_type=human; environment와 build_id를 명시적으로 선택. bot/automation/unknown은 별도 QA 피벗. 인간 대 AI에서 사람의 선택 이벤트만 인간 지표에 포함.",
+      "numerator": "각 outcome별 DISTINCT run_id, 종결 수신 시도 수",
+      "denominator": "보고 기간에 시작한 DISTINCT run_id; 해결 성공률은 별도로 success/(success+failure)",
+      "unit": "count 및 비율",
+      "window": "보고서 기간 [from_utc,to_utc), 시작 이벤트 기준 시도 코호트. 비율은 원분자/원분모 합산 후 계산. 기간 말 미종결은 unresolved로 별도 표시.",
+      "empty": "분모 0은 null(자료 없음), 표본 수 0을 함께 표시. 누락 필드는 unknown으로 분리하고 0으로 채우지 않는다.",
+      "segments": [
+        "stage_id",
+        "reason"
+      ],
+      "abandonment": "명시적 메뉴 복귀/포기/연결 종료만 관찰된 quit/disconnect로 기록. 종결 없는 시도는 unresolved/censored이며 실패로 추정하지 않는다. 일시정지·백그라운드는 active_duration_ms에서 제외. 임의 이탈 시간 기준 없음.",
+      "interpretation": "quit/disconnect/unresolved를 failure와 섞지 않는다. 시작 코호트 결과 분포와 해결된 시도 성공률을 별도 열로 둔다. 성공 종료가 없는 무한 모드는 해결 성공률을 산출하지 않는다.",
+      "status": "proposed_not_implemented"
+    }
+  ],
+  "common_contract": "C:/work/project-resume/tools/game-metrics/README.md",
+  "runtime_vendor": {
+    "source": "C:/work/project-resume/tools/game-metrics/adapters/godot/GameMetrics.gd",
+    "destination": "C:/work/project-resume/games/26_LM/scripts/telemetry/GameMetrics.gd",
+    "version": "1.0.0",
+    "sha256": "75756a8be72cd11990f17449917c1cc8180cc81c53539ddb6ccf5073133bde3a"
+  },
+  "verification": {
+    "qa_log": "C:/Users/bada/Documents/Codex/2026-10-20/new-chat/metrics-26-runtime-qa.jsonl",
+    "pivots": "C:/Users/bada/Documents/Codex/2026-10-20/new-chat/metrics-26-pivots",
+    "tests": "Godot4.6 adapter2029 checks; GUT30/30(95asserts); final embedded PCK actual Game scene QA36checks/19events, failures0. Controlled stage callbacks plus actual choice/death/save methods, not natural full playthrough.",
+    "build": "Existing package-single.cjs exported embedded PCK; loaded final EXE with Godot4.6 --main-pack and external test driver; emitted build_id 26-6cf874ad9e9e6f2e matches source scope fingerprint.",
+    "final_executable": "D:/CodexOutputs/LivingMansion/LivingMansion.exe",
+    "final_executable_sha256": "2bf789f9e7dc68c8113db50f96dabe2fcd85f0735b57abd1f33d08cb4b37bbe7",
+    "limits": "Known headless exit ObjectDB/resource warnings remain. Initial attempt to load excluded res://tests script failed, owned PID39580 stopped; successful final test used external driver over embedded final payload. No native visual QA claimed."
+  },
+  "source_identity": {
+    "root": "C:/work/project-resume/games/26_LM",
+    "branch": "backup/2026-10-02-local",
+    "head": "7f592f51d712a28eee5fe21ceebde10268d9c46a",
+    "remote": "https://github.com/KeeCOr/26_LandOfMagic.git",
+    "dirty": 112
+  },
+  "build_identity": {
+    "build_id": "26-6cf874ad9e9e6f2e",
+    "method": "SHA256 of scoped runtime integration files with build-id placeholder; full delivered payload separately verified",
+    "files": [
+      "autoloads/RunMetrics.gd",
+      "autoloads/SaveData.gd",
+      "project.godot",
+      "scenes/game/Game.gd",
+      "scripts/telemetry/GameMetrics.gd"
+    ]
+  }
+}

@@ -5,11 +5,19 @@
 [application]
 
 config/name="LivingMansion"
+config/version="0.3.9"
 config/features=PackedStringArray("4.3", "Forward Plus")
 run/main_scene="res://scenes/main_menu/MainMenu.tscn"
 config/icon="res://icon.png"
 
 [autoload]
+
+NpcGuide="*res://autoloads/NpcGuide.gd"
+
+RunMetrics="*res://autoloads/RunMetrics.gd"
+IdentityMusic="*res://autoloads/IdentityMusic.gd"
+Feedback="*res://autoloads/Feedback.gd"
+
 
 SaveData="*res://autoloads/SaveData.gd"
 GameState="*res://autoloads/GameState.gd"
