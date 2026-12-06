@@ -5,7 +5,7 @@
 [application]
 
 config/name="LivingMansion"
-config/version="0.3.9"
+config/version="0.3.10"
 config/features=PackedStringArray("4.3", "Forward Plus")
 run/main_scene="res://scenes/main_menu/MainMenu.tscn"
 config/icon="res://icon.png"

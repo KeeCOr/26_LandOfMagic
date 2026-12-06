@@ -251,3 +251,8 @@ v0.3.3 최종 실행파일 D:\CodexOutputs\LivingMansion\LivingMansion.exe · SH
 - 레이아웃: 별도 headless 탐침에서 640×480 및 1152×648 모두 안내 카드/지속 안내문/배치 슬롯 영역의 교차 없음으로 통과했다.
 - 한계: 이는 Godot Control 레이아웃·상태 검증이며, 변경 후 GPU 렌더링을 사람이 직접 보는 최종 네이티브 화면 검수는 수행하지 않았다. GUT 폰트 UID fallback 및 종료 시 ObjectDB/2~4 resources 경고는 기존 상태로 남는다.
 - 배포 범위: 새 EXE/빌드, Git 커밋·push, Drive 업로드는 수행하지 않았다. 기존 dirty 변경은 보존했다.
+
+
+## 2026-12-06 최신 UI 실행본 0.3.10 검증
+
+배치 안내 문구를 유지하고 중복 툴팁·안내 숨김을 정리한 최신 소스를 실행본에 반영했다. 정비 교환 표시·기존 전투/성장 규칙을 유지한다. 연출 fixture26 및 GUT 전체 통과. 후보·표준 실행본에서 실제 메뉴/배치/이동 입력 → 자율 전투·성장·첫 정비·실제 두 슬롯 교환/준비/수명 소멸을 확인했다. 전체 내장 PCK 381개 항목, 정본/전용 빌드 입력과 공식 엔진 템플릿을 대조했다. 최종 0.3.10: D:/CodexOutputs/LivingMansion/LivingMansion.exe (SHA-256 5219859f3604b6f292a31194990ea33005e0dce15fee3dd805d4ab3b260b6906). 숨김·음소거·headless 검증이며 사람의 GPU 화면/청감·미감·학습/재미·전체 캠페인 인증은 아니다. 근거: D:/CodexBuilds/tasks/presentation-implementation-20261205/git-drive-20261206/latest-26/root-closeout-check.json.

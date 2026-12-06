@@ -338,3 +338,8 @@ v0.3.3 최종 실행파일 D:\CodexOutputs\LivingMansion\LivingMansion.exe · SH
 ### 0.3.7 最終/최종 실행 검증 · 2026-12-01
 
 최종 EXE 자체 일반 UI 배치→입력이동→자율 전투 첫웨이브에서 HP96/레벨2,자동발사원점/실제피격방향/실제시설성장을 확인했다.9binding+13NPC검사통과. SHA2561002412fbd25917181284a368f8a1b5a250f51e4abcd374ec529bef31d65e2dd. headless/CREATE_NO_WINDOW 및실행중소유PID의표시창없음을확인했다. 증거D:/CodexBuilds/tasks/first-scenes-20261201/*final2* 및전체receipt native-scenes-result.md. GPU화면/사람3명초견평가는미수행. 외부--script시도는release에서실행되지않아실패기록후명시privateprofileopt-in내장검증기로고쳐재export했다. 실제기본플레이에서는검증기가실행되지않는다. 기존ObjectDB종료경고잔여.
+
+
+## 2026-12-06 최신 UI 실행본 0.3.10 검증
+
+배치 안내 문구를 유지하고 중복 툴팁·안내 숨김을 정리한 최신 소스를 실행본에 반영했다. 정비 교환 표시·기존 전투/성장 규칙을 유지한다. 연출 fixture26 및 GUT 전체 통과. 후보·표준 실행본에서 실제 메뉴/배치/이동 입력 → 자율 전투·성장·첫 정비·실제 두 슬롯 교환/준비/수명 소멸을 확인했다. 전체 내장 PCK 381개 항목, 정본/전용 빌드 입력과 공식 엔진 템플릿을 대조했다. 최종 0.3.10: D:/CodexOutputs/LivingMansion/LivingMansion.exe (SHA-256 5219859f3604b6f292a31194990ea33005e0dce15fee3dd805d4ab3b260b6906). 숨김·음소거·headless 검증이며 사람의 GPU 화면/청감·미감·학습/재미·전체 캠페인 인증은 아니다. 근거: D:/CodexBuilds/tasks/presentation-implementation-20261205/git-drive-20261206/latest-26/root-closeout-check.json.
